@@ -39,7 +39,7 @@ adamsimms.xyz/
 ### Installation
 
 ```bash
-git clone https://github.com/adamsimms/adamsimms.xyz.git
+git clone https://github.com/xyzhqco/adamsimms.xyz.git
 cd adamsimms.xyz
 npm install
 npm start
