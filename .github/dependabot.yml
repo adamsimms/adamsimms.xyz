@@ -1,49 +1,51 @@
+# Dependabot policy: see the templates README this file was copied from.
+# Security updates are enabled at the repo level (separate from version updates).
+# Add one block per ecosystem and directory (npm, pip, ...) with the same settings.
+# pip blocks also set: versioning-strategy: increase-if-necessary
+
 version: 2
 updates:
-  # Enable version updates for npm
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
-      interval: "weekly"
-      day: "monday"
-      time: "09:00"
-      timezone: "America/New_York"
-    open-pull-requests-limit: 10
-    reviewers:
-      - "adamsimms"
-    assignees:
-      - "adamsimms"
-    commit-message:
-      prefix: "chore(deps)"
-      include: "scope"
-    labels:
-      - "dependencies"
-      - "automated"
-    # Group minor and patch updates together
+      interval: "monthly"
+      time: "06:00"
+      timezone: "America/Toronto"
+    open-pull-requests-limit: 3
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
     groups:
-      dev-dependencies:
+      npm-dependencies:
         patterns:
           - "*"
         update-types:
           - "minor"
           - "patch"
-    # Keep major updates separate for careful review
-    ignore:
-      - dependency-name: "*"
-        update-types: ["version-update:semver-major"]
-    allow:
-      - dependency-type: "direct"
-      - dependency-type: "indirect"
+    commit-message:
+      prefix: "chore(deps)"
+    labels:
+      - "dependencies"
 
-  # Enable security updates for GitHub Actions
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
-      day: "monday"
+      interval: "monthly"
+      time: "06:00"
+      timezone: "America/Toronto"
+    open-pull-requests-limit: 3
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+    groups:
+      github-actions-dependencies:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
     commit-message:
       prefix: "chore(ci)"
     labels:
       - "ci/cd"
       - "dependencies"
-      - "automated"
