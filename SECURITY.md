@@ -4,7 +4,7 @@
 
 **Do not open public GitHub issues for security vulnerabilities.**
 
-Please report security issues privately using [GitHub private vulnerability reporting](https://github.com/adamsimms/adamsimms.xyz/security/advisories/new).
+Please report security issues privately using [GitHub private vulnerability reporting](https://github.com/xyzhqco/adamsimms.xyz/security/advisories/new).
 
 Include as much detail as possible: description, steps to reproduce, impact, and any suggested fix.
 

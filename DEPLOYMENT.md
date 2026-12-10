@@ -19,7 +19,7 @@ Production URL: `https://adamsimms.xyz`
 
 1. Go to [dash.cloudflare.com/pages](https://dash.cloudflare.com/pages)
 2. **Create a project** → **Connect to Git**
-3. Select `adamsimms/adamsimms.xyz`
+3. Select `xyzhqco/adamsimms.xyz`
 4. Configure:
 
 ```
